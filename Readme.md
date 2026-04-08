@@ -2,6 +2,16 @@
 
 Top-down arena shooter dans un univers cyberpunk.
 
+## Thème Déjà vu
+
+Le sentiment de déjà-vu dans ce jeu s’explique par plusieurs éléments. D’abord, le gameplay rappelle fortement celui de Brotato, lui-même inspiré de Vampire Survivors. Le jeu s’inscrit donc dans un genre déjà bien établi, ce qui peut donner une impression de familiarité dès les premières minutes.
+
+Ensuite, certaines mécaniques évoquent des titres comme Enter the Gungeon. Même si ce dernier n’a pas révolutionné le genre, il a popularisé un style de jeu reconnaissable, repris ici avec peu de variations majeures. Cela renforce encore cette sensation de déjà-vu.
+
+Enfin, le système de cartes permettant d’augmenter les statistiques du personnage est une mécanique très répandue dans le jeu vidéo. On la retrouve dans de nombreux titres, ce qui contribue à cette impression globale de déjà connu.
+
+Ainsi, le jeu combine plusieurs influences issues de références populaires, ce qui le rend accessible et familier, mais peut aussi donner l’impression d’un manque d’originalité.
+
 ## Concept
 
 DJ Cyborg Arena est une réplique assumée d'un gameplay très connu, dans la lignée de Brotato ou Vampire Survivors. Le principe est volontairement "déjà vu" : tu incarnes un DJ armé d'un pistolet sonique, tu traverses des vagues de cyborgs et tu survis le plus longtemps possible dans une arène qui s'emballe au rythme de la musique.
